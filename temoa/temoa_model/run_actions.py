@@ -267,6 +267,8 @@ def solve_instance(
             #optimizer.options["BarOrder"] = 0 # if solve times seem unusually long, try 0 or 1
             #optimizer.options["DualReductions"] = 0    # Default is 1. Set to 0 to determine if infeasible or unbounded
             #optimizer.options["BarHomogeneous"] = 1  # Default is -1. Set to 1 to force it on
+            optimizer.options["SoftMemLimit"] = 32    # Soft memory limit, in GB
+            optimizer.options["TimeLimit"] = 30*60   # Time limit, in seconds.
 
         elif solver_name == 'appsi_highs':
             pass
