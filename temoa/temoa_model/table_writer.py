@@ -385,7 +385,7 @@ class TableWriter:
         flow_data = self.calculate_flows(M=M)
         self._insert_summary_flow_results(flow_data=flow_data, iteration=iteration, summarize_output_flow=summarize_output_flow)
 
-    def _insert_summary_flow_results(self, flow_data: dict, iteration: int | None, summarize_output_flow: bool) -> None:
+    def _insert_summary_flow_results(self, flow_data: dict, iteration: int | None, summarize_output_flow: bool = True) -> None:
         if not self.tech_sectors:
             raise RuntimeError('tech sectors not available... code error')
 

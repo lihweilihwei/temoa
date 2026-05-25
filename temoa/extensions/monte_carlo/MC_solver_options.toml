@@ -6,9 +6,9 @@ num_workers = 11
 [gurobi]
 
 Method= 2  # Barrier ONLY
-Threads= 20  # per solver instance
-BarConvTol = 1.0e-2  # Relative Barrier Tolerance primal-dual
-FeasibilityTol= 1.0e-2  # pretty loose
+Threads= 8  # per solver instance, was 20
+BarConvTol = 1.0e-5  # Relative Barrier Tolerance primal-dual, was 1.0e-2
+FeasibilityTol= 1.0e-6  # pretty loose, was 1.0e-2
 Crossover= 0  # Disabled
 TimeLimit= 18000  # 5 hrs
 

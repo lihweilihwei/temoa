@@ -287,6 +287,7 @@ class MCSequencer:
             raise ValueError(
                 'Instance name does not appear to contain a -idx value.  The manager should be tagging/updating this'
             )
+        print(f'Processing results for {brick.name}')
         idx = int(brick.name.split('-')[-1])
         if idx in self.seen_instance_indices:
             raise ValueError(f'Instance index {idx} already seen.  Likely coding error')
