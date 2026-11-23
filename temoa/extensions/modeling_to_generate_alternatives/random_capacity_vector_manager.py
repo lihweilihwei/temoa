@@ -120,16 +120,19 @@ class RandomCapacityVectorManager(VectorManager):
         # allows repeatable MGA vectors if categories dont change
         self.reuse_random_vectors = True
 
+        # monitor/report the size of the hull for each new point.
+        # only works for very small number of categories, scales poorly.
+        # NOTE: this default must be set *before* initialize(), which will turn it off
+        # for large category counts (see the >6 categories check below). Setting it
+        # after initialize() would silently clobber that guard back to True.
+        self.hull_monitor = True
+        self.perf_data = {}
+
         self.initialize()
         self.basis_coefficients: Queue[np.ndarray] = self._generate_basis_coefficients(
             self.category_mapping, self.technology_size, self.include_min, self.include_max
         )
 
-        # monitor/report the size of the hull for each new point.
-        # only works for very small number of categories, scales poorly
-        self.hull_monitor = True
-        self.perf_data = {}
-        
 
     def initialize(self) -> None:
         """
@@ -309,8 +312,7 @@ class RandomCapacityVectorManager(VectorManager):
             self.hull_points = np.atleast_2d(hull_point)
         else:
             self.hull_points = np.vstack((self.hull_points, hull_point))
-        if self.hull_monitor:
-            self.tracker()
+        self.tracker()
 
         return res
 
@@ -474,9 +476,16 @@ class RandomCapacityVectorManager(VectorManager):
                         0,
                     ] * num_marks
                 res.extend(marks)
-
+            
             entry = np.array(res)
+
+            # if np.sum(entry) is zero or nan, print warning
+            if np.sum(entry) == 0 or np.isnan(np.sum(entry)):
+                logger.warning(f"Skipping basis vector for category {selected_cat} because it has no associated technologies. entry is all zeros or nan.")
+                continue
+            
             entry = entry / np.array(np.sum(entry))
+            
             if include_min: q.put(entry)  # +ve value -> minimisation
             if include_max: q.put(-entry)  # -ve value -> maximisation
 
@@ -486,9 +495,15 @@ class RandomCapacityVectorManager(VectorManager):
         """
         A little function to track the size of the hull, after it is built initially
         Note:  This hull is a "throw away" and only used for volume calc, but it is pretty quick
+        (except at high dimension/point count -- see hull_monitor guard in initialize()).
         """
         points = self.hull_points[:, np.amax(self.hull_points, axis=0) - np.amin(self.hull_points, axis=0) > 1]
+        # this dump is cheap (a DataFrame write) and independent of dimension, so always keep it
         pd.DataFrame(points).to_csv(Path(get_OUTPUT_PATH(), 'hull_points.csv'))
+        if not self.hull_monitor:
+            # ConvexHull rebuild + volume below is combinatorial in point count/dimension and can
+            # take hours at high category counts (see initialize()); skip it when disabled.
+            return
         try: self.hull = Hull(points) # bit of a hack... works when there are enough points...
         except Exception as e:
             print(e)

@@ -1,0 +1,12 @@
+LifetimeTech and CostVar / CostFixed mismatch
+- LifetimeTech: change E01 and E21 to 20 years (from 40)
+
+Error: Failed to set value for param=CostFixed, index=('utopia', 2000, 'E01', 1980), value=70.0.
+        source error message="Index '('utopia', 2000, 'E01', 1980)' is not valid for indexed component 'CostFixed'"
+
+It does not pick up same error for E21. Suggest ignoring index if it's invalid and turning this into a warning instead?
+
+
+Others
+- Technology: remove E31
+- Efficiency: add utopia	ethos	IMPDSL1	1990	DSL	1, but region=utopia_1

@@ -1,0 +1,22 @@
+run,param,index,mod,value,notes
+1,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,0,increase CostInvest of eRoads by 1x across all vintages
+2,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,0.2,increase CostInvest of eRoads by 1.2x across all vintages
+3,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,0.4,increase CostInvest of eRoads by 1.4x across all vintages
+4,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,0.6,increase CostInvest of eRoads by 1.6x across all vintages
+5,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,0.8,increase CostInvest of eRoads by 1.8x across all vintages
+6,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,1,increase CostInvest of eRoads by 2x across all vintages
+7,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,1.2,increase CostInvest of eRoads by 2.2x across all vintages
+8,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,1.4,increase CostInvest of eRoads by 2.4x across all vintages
+9,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,1.6,increase CostInvest of eRoads by 2.6x across all vintages
+10,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,1.8,increase CostInvest of eRoads by 2.8x across all vintages
+11,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,2,increase CostInvest of eRoads by 3x across all vintages
+12,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,2.2,increase CostInvest of eRoads by 3.2x across all vintages
+13,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,2.4,increase CostInvest of eRoads by 3.4x across all vintages
+14,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,2.6,increase CostInvest of eRoads by 3.6x across all vintages
+15,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,2.8,increase CostInvest of eRoads by 3.8x across all vintages
+16,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,3,increase CostInvest of eRoads by 4x across all vintages
+17,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,3.2,increase CostInvest of eRoads by 4.2x across all vintages
+18,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,3.4,increase CostInvest of eRoads by 4.4x across all vintages
+19,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,3.6,increase CostInvest of eRoads by 4.6x across all vintages
+20,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,3.8,increase CostInvest of eRoads by 4.8x across all vintages
+21,CostInvest,*|T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5|*,r,4,increase CostInvest of eRoads by 5x across all vintages

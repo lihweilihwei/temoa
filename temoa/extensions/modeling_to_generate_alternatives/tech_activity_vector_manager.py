@@ -344,7 +344,13 @@ class TechActivityVectorManager(VectorManager):
                 res.extend(marks)
 
             entry = np.array(res)
-            entry = entry / np.array(np.sum(entry))
+
+            try: 
+                entry = entry / np.array(np.sum(entry))
+            except ZeroDivisionError:
+                logger.warning(f"Skipping basis vector for category {selected_cat} because all associated technologies have zero size.")
+                continue
+            
             q.put(entry)  # high value
             q.put(-entry)  # low value
 

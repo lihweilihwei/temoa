@@ -1,13 +1,13 @@
 # A container for solver options
 # the top level solver name in brackets should align with the solver name in the config.toml
 
-num_workers = 2 # (was 6)
+num_workers = 4 # (was 6)
 
 [gurobi]
 #DualReductions = 0 # apparently forces either infeasible or unbounded?
 Method = 2  # Barrier ONLY
-Threads = 12  # per solver instance (was 20)
-BarConvTol = 0.001  # Relative Barrier Tolerance primal-dual (was 0.01)
+Threads = 8  # per solver instance (was 20)
+BarConvTol = 0.0001  # Relative Barrier Tolerance primal-dual (was 0.01)
 FeasibilityTol = 0.001  # pretty loose ## Setting to 0.01 gets stuck on ordering for 900s?
 Crossover = 0  # Disabled
 TimeLimit = 18000  # 5 hrs

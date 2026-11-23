@@ -221,7 +221,10 @@ class MgaSequencer:
 
         # 5.  Set up the Workers
         work_queue = Queue(1)  # restrict the queue to hold just 1 models in it max
-        result_queue = Queue(2)
+        num_workers = self.num_workers
+        # sized to num_workers + 1 so that a worker can never block trying to hand back a
+        # result during shutdown (see the ZEBRA loop below, which alternates puts and drains)
+        result_queue = Queue(num_workers + 1)
         log_queue = Queue(50)
         # make workers
         workers = []
@@ -229,7 +232,6 @@ class MgaSequencer:
             'solver_name': self.config.solver_name,
             'solver_options': self.worker_solver_options,
         }
-        num_workers = self.num_workers
         # construct path for the solver logs
         s_path = Path(get_OUTPUT_PATH(), 'solver_logs')
         if not s_path.exists():
@@ -291,22 +293,50 @@ class MgaSequencer:
                 logger.info('Starting shutdown process based on MGA time limit')
                 self.internal_stop = True
 
-        # 7. Shut down the workers and then the logging queue
+        # 7. Shut down the workers and then the logging queue.
+        # Send the shutdown signal to each worker, but don't block indefinitely on the put:
+        # a worker finishing a solve puts its result on result_queue before it comes back
+        # around to pick up 'ZEBRA', so results and 'COYOTE' shutdown acks can arrive
+        # interleaved with our signal deliveries. Sending and draining must happen in the
+        # SAME loop (a full result_queue and a full work_queue can otherwise deadlock each
+        # other), and every 'COYOTE' seen -- even while we're still sending signals -- must
+        # be counted here rather than discarded, or the wait-for-acks loop below hangs
+        # forever waiting for acks that already arrived.
         if self.verbose:
             print('shutting it down')
-        for _ in workers:
-            work_queue.put('ZEBRA')  # shutdown signal
+        signals_sent = 0
+        acks_received = 0
+        while signals_sent < num_workers:
+            try:
+                work_queue.put('ZEBRA', timeout=1)
+                signals_sent += 1
+            except queue.Full:
+                pass
+            try:
+                while True:
+                    next_result = result_queue.get_nowait()
+                    if next_result == 'COYOTE':  # shutdown ack
+                        acks_received += 1
+                    else:
+                        logger.debug('bagged a result during shutdown-signal delivery')
+                        vector_manager.process_results(M=next_result)
+                        self.process_solve_results(next_result)
+                        logger.info('Solve count: %d', self.solve_count)
+                        self.solve_count += 1
+                        if self.verbose or not self.config.silent:
+                            print(f'MGA Solve count: {self.solve_count}')
+            except Empty:
+                pass
 
-        # 7b.  Keep pulling results from the queue to empty it out
-        empty = 0
-        while True:
+        # 7b.  Keep pulling results from the queue until every worker has acked shutdown
+        while acks_received < num_workers:
             try:
                 next_result = result_queue.get_nowait()
-                if next_result == 'COYOTE':  # shutdown signal
-                    empty += 1
             except Empty:
                 next_result = None
-            if next_result is not None and next_result != 'COYOTE':
+            if next_result == 'COYOTE':  # shutdown ack
+                acks_received += 1
+            elif next_result is not None:
                 logger.debug('bagged a result post-shutdown')
                 vector_manager.process_results(M=next_result)
                 self.process_solve_results(next_result)
@@ -321,11 +351,15 @@ class MgaSequencer:
                     process_logger.handle(record)
                 except Empty:
                     break
-            if empty == num_workers:
-                break
+            if next_result is None:
+                time.sleep(0.05)  # avoid busy-spinning while waiting on a worker
 
         for w in workers:
-            w.join()
+            w.join(timeout=30)
+            if w.is_alive():
+                logger.warning('Worker %s did not exit within timeout; terminating.', w.name)
+                w.terminate()
+                w.join()
             logger.debug('worker wrapped up...')
 
         log_queue.close()

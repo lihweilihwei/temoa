@@ -1,0 +1,63 @@
+run,param,index,mod,value,notes
+1,Efficiency,ON|T_h2_hdv_t_lh|T_HDV_T_LH_FCEV|*|T_annual_tkm_hdv_t_lh,r,0,Baseline run
+2,Efficiency,ON|T_h2_hdv_t_lh|T_HDV_T_LH_FCEV|*|T_annual_tkm_hdv_t_lh,r,0.3,Increase H2FCET efficiency by 30% across all vintages. Autonomie Low vs High case
+3,CostInvest,ON|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-0.5,Decrease Costs of long-haul H2 supply by xx% across all vintages
+3,CostFixed,ON|*|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-0.5,Decrease Costs of long-haul H2 supply by xx% across all vintages
+3,CostVariable,ON|*|I_H2_distribution|*,r,-0.5,Decrease Costs of long-haul H2 supply by xx% across all vintages
+4,CostInvest,ON|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-0.75,Decrease Costs of long-haul H2 supply by xx% across all vintages
+4,CostFixed,ON|*|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-0.75,Decrease Costs of long-haul H2 supply by xx% across all vintages
+4,CostVariable,ON|*|I_H2_distribution|*,r,-0.75,Decrease Costs of long-haul H2 supply by xx% across all vintages
+5,CostInvest,ON|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-1,Decrease Costs of long-haul H2 supply by xx% across all vintages
+5,CostFixed,ON|*|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-1,Decrease Costs of long-haul H2 supply by xx% across all vintages
+5,CostVariable,ON|*|I_H2_distribution|*,r,-1,Decrease Costs of long-haul H2 supply by xx% across all vintages
+6,CostInvest,ON|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-1,Decrease Costs of long-haul H2 supply by xx% across all vintages & 100% electrolyzer efficiency
+6,CostFixed,ON|*|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-1,Decrease Costs of long-haul H2 supply by xx% across all vintages & 100% electrolyzer efficiency
+6,CostVariable,ON|*|I_H2_distribution|*,r,-1,Decrease Costs of long-haul H2 supply by xx% across all vintages & 100% electrolyzer efficiency
+6,Efficiency,ON|I_elc_dc|I_H2_ELC_ALK/I_H2_ELC_PEM|*|I_h2,s,1,Decrease Costs of long-haul H2 supply by xx% across all vintages & 100% electrolyzer efficiency
+7,CostInvest,ON|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-1,Decrease Costs of long-haul H2 supply by xx% across all vintages & 100% electrolyzer and fuel cell efficiency
+7,CostFixed,ON|*|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-1,Decrease Costs of long-haul H2 supply by xx% across all vintages & 100% electrolyzer and fuel cell efficiency
+7,CostVariable,ON|*|I_H2_distribution|*,r,-1,Decrease Costs of long-haul H2 supply by xx% across all vintages & 100% electrolyzer and fuel cell efficiency
+7,Efficiency,ON|I_elc_dc|I_H2_ELC_ALK/I_H2_ELC_PEM|*|I_h2,s,1,Decrease Costs of long-haul H2 supply by xx% across all vintages & 100% electrolyzer and fuel cell efficiency
+7,Efficiency,ON|T_h2_hdv_t_lh|T_HDV_T_LH_FCEV|*|T_annual_tkm_hdv_t_lh,r,0.85,Decrease Costs of long-haul H2 supply by xx% across all vintages & 100% electrolyzer and fuel cell efficiency
+8,CostInvest,ON|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-0.5,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+8,CostFixed,ON|*|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-0.5,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+8,CostVariable,ON|*|I_H2_distribution|*,r,-0.5,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+8,CostInvest,ON|T_HDV_T_LH_FCEV|*,r,-0.5,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+9,CostInvest,ON|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-0.75,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+9,CostFixed,ON|*|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-0.75,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+9,CostVariable,ON|*|I_H2_distribution|*,r,-0.75,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+9,CostInvest,ON|T_HDV_T_LH_FCEV|*,r,-0.75,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+10,CostInvest,ON|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-1,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+10,CostFixed,ON|*|T_H2_HDV_T_LH_REFUEL/T_H2_HDV_T_LH_REFUEL_duplicated/I_H2_ELC_ALK/I_H2_ELC_ALK_duplicated/I_H2_ELC_PEM/I_H2_ELC_PEM_duplicated/I_H2_COMP_100_700/I_H2_COMP_10_100|*,r,-1,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+10,CostVariable,ON|*|I_H2_distribution|*,r,-1,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+10,CostInvest,ON|T_HDV_T_LH_FCEV|*,r,-1,Decrease Costs of long-haul H2 supply & H2FCETs by xx% across all vintages
+11,CostInvest,ON|I_FT_RWGS|*,r,-1,"Zero e-diesel production costs excluding feedstock"
+11,CostFixed,ON|*|I_FT_RWGS|*,r,-1,"Zero e-diesel production costs excluding feedstock"
+11,CostVariable,ON|*|I_FT_RWGS|*,r,-1,"Zero e-diesel production costs excluding feedstock"
+12,CostInvest,ON|T_HDV_T_LH_CHRG_LRGBATT/T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5/T_HDV_T_LH_CHRG_FSTCHRG|*,r,1,Increase Costs of eRoads and plug-in chargers by 2x across all vintages
+12,CostFixed,ON|*|T_HDV_T_LH_CHRG_LRGBATT/T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5/T_HDV_T_LH_CHRG_FSTCHRG|*,r,1,Increase Costs of eRoads and plug-in chargers by 2x across all vintages
+13,CostInvest,ON|T_HDV_T_LH_CHRG_LRGBATT/T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5/T_HDV_T_LH_CHRG_FSTCHRG|*,r,2,Increase Costs of eRoads and plug-in chargers by 3x across all vintages
+13,CostFixed,ON|*|T_HDV_T_LH_CHRG_LRGBATT/T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5/T_HDV_T_LH_CHRG_FSTCHRG|*,r,2,Increase Costs of eRoads and plug-in chargers by 3x across all vintages
+14,CostInvest,ON|T_HDV_T_LH_CHRG_LRGBATT/T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5/T_HDV_T_LH_CHRG_FSTCHRG|*,r,3,Increase Costs of eRoads and plug-in chargers by 4x across all vintages
+14,CostFixed,ON|*|T_HDV_T_LH_CHRG_LRGBATT/T_HDV_T_LH_CHRG_ERDS1/T_HDV_T_LH_CHRG_ERDS2/T_HDV_T_LH_CHRG_ERDS3/T_HDV_T_LH_CHRG_ERDS4/T_HDV_T_LH_CHRG_ERDS5/T_HDV_T_LH_CHRG_FSTCHRG|*,r,3,Increase Costs of eRoads and plug-in chargers by 4x across all vintages
+15,CostInvest,ON|T_HDV_T_LH_BEV_LRGBATT|*,r,1,Increase CostInvest of BETs by 2x across all vintages
+15,CostInvest,ON|T_HDV_T_LH_BEV_FSTCHRG|*,r,1,Increase CostInvest of BETs by 2x across all vintages
+15,CostInvest,ON|T_HDV_T_LH_BEV_ERDS1|*,r,1,Increase CostInvest of BETs by 2x across all vintages
+15,CostInvest,ON|T_HDV_T_LH_BEV_ERDS2|*,r,1,Increase CostInvest of BETs by 2x across all vintages
+15,CostInvest,ON|T_HDV_T_LH_BEV_ERDS3|*,r,1,Increase CostInvest of BETs by 2x across all vintages
+15,CostInvest,ON|T_HDV_T_LH_BEV_ERDS4|*,r,1,Increase CostInvest of BETs by 2x across all vintages
+15,CostInvest,ON|T_HDV_T_LH_BEV_ERDS5|*,r,1,Increase CostInvest of BETs by 2x across all vintages
+16,CostInvest,ON|T_HDV_T_LH_BEV_LRGBATT|*,r,2,Increase CostInvest of BETs by 3x across all vintages
+16,CostInvest,ON|T_HDV_T_LH_BEV_FSTCHRG|*,r,2,Increase CostInvest of BETs by 3x across all vintages
+16,CostInvest,ON|T_HDV_T_LH_BEV_ERDS1|*,r,2,Increase CostInvest of BETs by 3x across all vintages
+16,CostInvest,ON|T_HDV_T_LH_BEV_ERDS2|*,r,2,Increase CostInvest of BETs by 3x across all vintages
+16,CostInvest,ON|T_HDV_T_LH_BEV_ERDS3|*,r,2,Increase CostInvest of BETs by 3x across all vintages
+16,CostInvest,ON|T_HDV_T_LH_BEV_ERDS4|*,r,2,Increase CostInvest of BETs by 3x across all vintages
+16,CostInvest,ON|T_HDV_T_LH_BEV_ERDS5|*,r,2,Increase CostInvest of BETs by 3x across all vintages
+17,CostInvest,ON|T_HDV_T_LH_BEV_LRGBATT|*,r,3,Increase CostInvest of BETs by 4x across all vintages
+17,CostInvest,ON|T_HDV_T_LH_BEV_FSTCHRG|*,r,3,Increase CostInvest of BETs by 4x across all vintages
+17,CostInvest,ON|T_HDV_T_LH_BEV_ERDS1|*,r,3,Increase CostInvest of BETs by 4x across all vintages
+17,CostInvest,ON|T_HDV_T_LH_BEV_ERDS2|*,r,3,Increase CostInvest of BETs by 4x across all vintages
+17,CostInvest,ON|T_HDV_T_LH_BEV_ERDS3|*,r,3,Increase CostInvest of BETs by 4x across all vintages
+17,CostInvest,ON|T_HDV_T_LH_BEV_ERDS4|*,r,3,Increase CostInvest of BETs by 4x across all vintages
+17,CostInvest,ON|T_HDV_T_LH_BEV_ERDS5|*,r,3,Increase CostInvest of BETs by 4x across all vintages

@@ -1,0 +1,12 @@
+run,param,index,mod,value,notes
+1,CostEmission,ON|*|co2,s,0,million 2020 CAD per ktCO2
+2,CostEmission,ON|*|co2,s,0.1,million 2020 CAD per ktCO2
+3,CostEmission,ON|*|co2,s,0.2,million 2020 CAD per ktCO2
+4,CostEmission,ON|*|co2,s,0.3,million 2020 CAD per ktCO2
+5,CostEmission,ON|*|co2,s,0.4,million 2020 CAD per ktCO2
+6,CostEmission,ON|*|co2,s,0.5,million 2020 CAD per ktCO2
+7,CostEmission,ON|*|co2,s,0.6,million 2020 CAD per ktCO2
+8,CostEmission,ON|*|co2,s,0.7,million 2020 CAD per ktCO2
+9,CostEmission,ON|*|co2,s,0.8,million 2020 CAD per ktCO2
+10,CostEmission,ON|*|co2,s,0.9,million 2020 CAD per ktCO2
+11,CostEmission,ON|*|co2,s,1,million 2020 CAD per ktCO2
