@@ -305,6 +305,8 @@ class MCRunFactory:
             return []
         # check for correct index length (would be odd, but...)
         first_index = tuple(param_data.keys())[0]
+        if first_index is None:  # single-value param (e.g. GlobalDiscountRate): only index '*' matches
+            return [None] if target_index == ('*',) else []
         if len(target_index) != len(first_index):
             raise ValueError(
                 f'length of search index {target_index} for parameter {param} does not match data ex: {first_index}'
